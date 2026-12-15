@@ -11,15 +11,14 @@ Notice; argv can accept numbers AND strings/characters.
 #include <stdio.h>
 
 int main(int argc, char* argv[]) {
+  printf("argc = %d [Argument Counter] \n", argc);
+    //Argc [Argument counter] is the number of arguments given to the function.
+    //note: the null character [for termination] at the end adds 1 to the count.
 
-    // Prints the number of arguments
-  	printf("argc = %d\n", argc); //note: the null character at the end adds 1 to the count.
-
-    // Prints all of argv in order.
-  printf("argv[0] is always = %s \n", argv[0]);
+  printf("argv[0] [argument vector] is always = %s. Notice this is the exe file \n", argv[0]);
     for (int i = 1; i < argc; i++) {
         printf("argv[%d] = %s \n", i, argv[i] );
     }
-
+  printf("Notice; argv is an array with the command inputs as elements.");
     return 0;
 }
